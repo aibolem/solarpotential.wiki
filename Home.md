@@ -1,6 +1,8 @@
 [Welcome to the solarpotential wiki!
 ](https://github.com/aibolem/solarpotential/wiki/Home)
 
+https://github.com/aibolem/solarpotential/releases/tag/1.0
+
 https://www.mlit.go.jp/plateau/file/libraries/doc/plateau_tech_doc_0030_ver01.pdf
 
 ![image](https://github.com/user-attachments/assets/fa9debbf-345d-4cc1-802c-3170e8ba0ef8)
