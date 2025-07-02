@@ -1,4 +1,7 @@
-Welcome to the solarpotential wiki!
+[Welcome to the solarpotential wiki!
+](https://github.com/aibolem/solarpotential/wiki/Home)
+
+
 
 
 # カーボンニュートラル施策推進支援システム <!-- OSSの対象物の名称を記載ください。分かりやすさを重視し、できるだけ日本語で命名ください。英語名称の場合は日本語説明を（）書きで併記ください。 -->
