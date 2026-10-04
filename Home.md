@@ -11,7 +11,7 @@ https://www.mlit.go.jp/plateau/file/libraries/doc/plateau_tech_doc_0030_ver01.pd
 
 # カーボンニュートラル施策推進支援システム <!-- OSSの対象物の名称を記載ください。分かりやすさを重視し、できるだけ日本語で命名ください。英語名称の場合は日本語説明を（）書きで併記ください。 -->
 
-![概要](./img/tutorial_001.png) <!-- OSSの対象物のスクリーンショット（画面表示がない場合にはイメージ画像）を貼り付けください -->
+![概要](https://github.com/aibolem/solarpotential/blob/main/img/tutorial_001.png) <!-- OSSの対象物のスクリーンショット（画面表示がない場合にはイメージ画像）を貼り付けください -->
 
 ## 更新履歴
 | 更新日時 | リリース | 更新内容 |
