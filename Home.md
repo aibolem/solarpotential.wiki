@@ -1,4 +1,4 @@
-[Welcome to the solarpotential wiki!
+[Welcome to the solarpotential_aibolem wiki!
 ](https://github.com/aibolem/solarpotential/wiki/Home)
 
 https://github.com/aibolem/solarpotential/releases/tag/1.0
