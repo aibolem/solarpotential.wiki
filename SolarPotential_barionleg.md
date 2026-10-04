@@ -1,5 +1,9 @@
 [Welcome to the SolarPotential_barionleg wiki!](https://github.com/barionleg/SolarPotential/wiki/Home/)
 
+lokalt: D:\KIM\I_VICE_13\github_clones_vi_disk\earthquake-simulation-tools
+
+lokalt2:  G:\Clones_github\solarpotential
+
 https://barionleg.github.io/SolarPotential/manual/devMan.html
 
 <img width="942" height="434" alt="image" src="https://github.com/user-attachments/assets/fa5a26ea-b62c-4b1b-96d9-567789019980" />
